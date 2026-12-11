@@ -48,18 +48,6 @@ I have over 12 years of research experience spanning bioinformatics, computation
 **AI/ML:** Scikit-learn, TensorFlow, Keras, PyTorch  
 **Computing:** Linux, High-Performance Computing (HPC), SLURM, Nextflow
 
-## Website Sections
-
-The website provides information about:
-
-- Academic profile and research experience
-- Research interests and ongoing projects
-- Selected scientific publications
-- Editorial and peer-review activities
-- Teaching, training, and workshops
-- Awards and recognitions
-- Technical skills and contact information
-
 ## Contact
 
 **Dr. Jai Chand Patel, PhD**  
