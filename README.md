@@ -68,34 +68,3 @@ Department of Physiology
 All India Institute of Medical Sciences (AIIMS), Raebareli, India
 
 📧 Email: jaichandpatel2@gmail.com
-
-## Website Technology
-
-This website is built using:
-
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
-It is designed to be responsive and accessible across desktop, tablet, and mobile devices.
-
-## Deployment
-
-This website is hosted using **GitHub Pages**.
-
-To deploy or update the website:
-
-1. Upload the website files to the root directory of this repository.
-2. Open **Settings → Pages** in the GitHub repository.
-3. Select **Deploy from a branch**.
-4. Choose the `main` branch and `/ (root)` folder.
-5. Save the settings.
-
-The website will be published at:
-
-**https://jaichandpatel.github.io/**
-
----
-
-*This repository contains the source files for my academic profile website. The website is periodically updated to reflect new research contributions, publications, projects, and academic activities.*
